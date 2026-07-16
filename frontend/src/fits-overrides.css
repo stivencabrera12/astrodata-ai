@@ -1,0 +1,14 @@
+.runFitsRow{display:grid;grid-template-columns:1.3fr .7fr;gap:9px;margin:12px 0 45px}
+.runFitsRow .runFits{margin:0}
+.demoFits{border:1px solid #466170;background:#0b151c;color:#71d8f5;font:8px 'DM Mono';display:flex;align-items:center;justify-content:center;gap:9px;cursor:pointer}
+.demoFits svg{width:15px}.demoFits:disabled{opacity:.4}
+@media(max-width:680px){.runFitsRow{grid-template-columns:1fr}.demoFits{height:48px}}
+
+/* Subtle astrophotography backdrop and independent atmospheric motion. */
+.hero{background-image:linear-gradient(90deg,#05070a 0%,#05070ad9 36%,#05070a24 73%,#05070a8f 100%),url('/assets/deep-space-hero-v2.png');background-size:cover;background-position:center right;border-bottom:1px solid #171d22}
+.cloudLayer{position:absolute;width:430px;height:430px;border-radius:50%;z-index:2;pointer-events:none;mix-blend-mode:screen;opacity:.13;filter:blur(5px);-webkit-mask-image:radial-gradient(circle at 48% 47%,#000 0 57%,transparent 71%);mask-image:radial-gradient(circle at 48% 47%,#000 0 57%,transparent 71%);background:repeating-radial-gradient(ellipse at 30% 42%,transparent 0 19px,#d8efff29 24px 30px,transparent 37px 54px),repeating-radial-gradient(ellipse at 68% 58%,transparent 0 25px,#ffffff20 31px 38px,transparent 45px 67px);animation:cloudDriftOne 42s linear infinite}
+.cloudLayer.cloudTwo{width:405px;height:405px;opacity:.08;filter:blur(8px);background:repeating-radial-gradient(ellipse at 54% 31%,transparent 0 28px,#b7ddf029 34px 43px,transparent 49px 72px);animation:cloudDriftTwo 61s linear infinite reverse}
+@keyframes cloudDriftOne{from{transform:rotate(0deg) translateX(-5px)}50%{transform:rotate(180deg) translateX(7px)}to{transform:rotate(360deg) translateX(-5px)}}
+@keyframes cloudDriftTwo{from{transform:rotate(0deg) scale(.98)}50%{transform:rotate(180deg) scale(1.015)}to{transform:rotate(360deg) scale(.98)}}
+@media(prefers-reduced-motion:reduce){.planet>img,.cloudLayer{animation:none!important}}
+@media(max-width:760px){.hero{background-position:62% center}.cloudLayer{opacity:.08}}

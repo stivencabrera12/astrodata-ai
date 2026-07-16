@@ -1,0 +1,28 @@
+LESSONS = {
+    "es": {
+        "language": "es", "title": "Del fotón a la evidencia", "introduction": "El sistema separa corrección instrumental, medición y validación. Cada etapa conserva advertencias para impedir conclusiones excesivas.",
+        "stages": [
+            {"id": "calibration", "title": "1. Calibración CCD", "plain": "Quitamos la huella electrónica de la cámara antes de medir el cielo.", "technical": "Master bias mediano; master dark escalado por exposición; master flat normalizado. Se propagan las incertidumbres de los masters.", "requires": ["Science FITS", "Bias FITS", "Dark FITS", "Flat FITS"]},
+            {"id": "wcs", "title": "2. Coordenadas y tiempo", "plain": "Traducimos píxeles a posiciones del cielo y la hora local a tiempo baricéntrico.", "technical": "WCS celeste ICRS, punto medio de exposición y BJD-TDB con Astropy light_travel_time.", "requires": ["WCS en encabezado", "DATE-OBS", "Observatorio", "RA/DEC objetivo"]},
+            {"id": "detection", "title": "3. Fuentes candidatas", "plain": "Buscamos puntos luminosos que sobresalen del fondo y medimos su forma.", "technical": "Fondo sigma-clipped, DAOStarFinder, umbral en sigma y FWHM configurable.", "requires": ["Imagen calibrada", "FWHM aproximado"]},
+            {"id": "photometry", "title": "4. Fotometría con errores", "plain": "Sumamos la luz de cada fuente y descontamos el cielo cercano.", "technical": "Apertura circular exacta, fondo local en anillo y propagación Poisson + read noise + masters.", "requires": ["Ganancia", "Ruido de lectura", "Radio de apertura"]},
+            {"id": "references", "title": "5. Referencias y catálogos", "plain": "Comparamos la fuente con estrellas estables y, si hay Internet, con Gaia o SIMBAD.", "technical": "Conjunto de referencias S/N≥10, magnitud diferencial y cruce WCS dentro de 2 arcsec.", "requires": ["WCS", "Varias fuentes", "Internet opcional"]},
+            {"id": "validation", "title": "6. Validación independiente", "plain": "Una variación gana credibilidad solo si aparece en observaciones separadas.", "technical": "Chi-cuadrado ponderado; exige tres mediciones y p<0.01 para marcar apoyo independiente.", "requires": ["Dos o más observaciones", "Tres para apoyo estadístico"]},
+        ],
+        "glossary": {"Bias": "Señal electrónica presente aun sin exposición.", "Dark": "Corriente térmica acumulada durante la exposición.", "Flat": "Mapa de sensibilidad desigual de los píxeles.", "WCS": "Transformación entre píxeles y coordenadas celestes.", "BJD-TDB": "Tiempo referido al baricentro del Sistema Solar.", "S/N": "Relación entre señal medida y su incertidumbre."},
+        "scientific_limit": "El sistema produce candidatos y evidencia cuantificada. La confirmación exige calibraciones adecuadas, control instrumental, observaciones independientes y revisión experta.",
+    },
+    "en": {
+        "language": "en", "title": "From photon to evidence", "introduction": "The system separates instrumental correction, measurement, and validation. Every stage preserves warnings to prevent overclaiming.",
+        "stages": [
+            {"id": "calibration", "title": "1. CCD calibration", "plain": "We remove the camera's electronic fingerprint before measuring the sky.", "technical": "Median master bias; exposure-scaled master dark; normalized master flat. Master uncertainties are propagated.", "requires": ["Science FITS", "Bias FITS", "Dark FITS", "Flat FITS"]},
+            {"id": "wcs", "title": "2. Coordinates and time", "plain": "We translate pixels into sky positions and local time into barycentric time.", "technical": "ICRS celestial WCS, exposure midpoint, and BJD-TDB through Astropy light_travel_time.", "requires": ["Header WCS", "DATE-OBS", "Observatory", "Target RA/DEC"]},
+            {"id": "detection", "title": "3. Candidate sources", "plain": "We find bright points above the background and measure their shape.", "technical": "Sigma-clipped background, DAOStarFinder, configurable sigma threshold and FWHM.", "requires": ["Calibrated image", "Approximate FWHM"]},
+            {"id": "photometry", "title": "4. Photometry with errors", "plain": "We add each source's light and subtract the nearby sky.", "technical": "Exact circular aperture, local annulus background, and Poisson + read-noise + master propagation.", "requires": ["Gain", "Read noise", "Aperture radius"]},
+            {"id": "references", "title": "5. References and catalogs", "plain": "We compare the target with stable stars and, when online, with Gaia or SIMBAD.", "technical": "Reference ensemble with S/N≥10, differential magnitude, and WCS matching within 2 arcsec.", "requires": ["WCS", "Multiple sources", "Optional Internet"]},
+            {"id": "validation", "title": "6. Independent validation", "plain": "A variation gains credibility only when it appears in separate observations.", "technical": "Weighted chi-square; requires three measurements and p<0.01 for independent support.", "requires": ["Two or more observations", "Three for statistical support"]},
+        ],
+        "glossary": {"Bias": "Electronic signal present without exposure.", "Dark": "Thermal current accumulated during exposure.", "Flat": "Map of unequal pixel sensitivity.", "WCS": "Transformation between pixels and sky coordinates.", "BJD-TDB": "Time referenced to the Solar System barycenter.", "S/N": "Ratio between measured signal and its uncertainty."},
+        "scientific_limit": "The system produces candidates and quantified evidence. Confirmation requires suitable calibrations, instrumental controls, independent observations, and expert review.",
+    },
+}

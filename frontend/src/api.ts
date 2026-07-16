@@ -1,0 +1,16 @@
+import axios from 'axios'
+import type {AIStatus,AnalysisOptions,AnalysisResult,Insight} from './types'
+import {analysisSchema} from './schema'
+import type {FitsInspection,FitsPipelineOptions,FitsPipelineResult,PipelineLesson} from './fitsTypes'
+const api=axios.create({baseURL:import.meta.env.VITE_API_URL||'http://localhost:8000/api/v1',timeout:90000})
+export async function analyze(file:File,onProgress:(n:number)=>void,options:AnalysisOptions={mode:'advanced',anomalyMethod:'robust_zscore',threshold:3.5}){const body=new FormData();body.append('file',file);body.append('mode',options.mode);body.append('anomaly_method',options.anomalyMethod);body.append('threshold',String(options.threshold));const {data}=await api.post<AnalysisResult>('/analyze',body,{onUploadProgress:e=>onProgress(e.total?Math.round(100*e.loaded/e.total):0)});return analysisSchema.parse(data)}
+export async function demo(){return analysisSchema.parse((await api.get<AnalysisResult>('/demo')).data)}
+export async function insight(id:string,question:string,level:string){return (await api.post<Insight>(`/analyses/${id}/insight`,{question,level})).data}
+export async function aiStatus(){return (await api.get<AIStatus>('/ai/status')).data}
+export async function configureAI(apiKey:string,model:string){return (await api.post<AIStatus>('/ai/config',{api_key:apiKey,model})).data}
+export async function clearAI(){return (await api.delete<AIStatus>('/ai/config')).data}
+export async function testAI(){return (await api.post<{ok:boolean;model:string;message:string}>('/ai/test')).data}
+export async function inspectFits(file:File){const body=new FormData();body.append('file',file);return (await api.post<FitsInspection>('/fits/inspect',body)).data}
+export async function runFitsPipeline(files:{science:File[];bias:File[];dark:File[];flat:File[]},options:FitsPipelineOptions,onProgress:(value:number)=>void){const body=new FormData();files.science.forEach(file=>body.append('science_files',file));files.bias.forEach(file=>body.append('bias_files',file));files.dark.forEach(file=>body.append('dark_files',file));files.flat.forEach(file=>body.append('flat_files',file));const entries:Record<string,string|number>={hdu_index:options.hduIndex,detection_sigma:options.detectionSigma,fwhm:options.fwhm,aperture_radius:options.apertureRadius,gain:options.gain,read_noise:options.readNoise,catalog_provider:options.catalogProvider,catalog_radius_arcmin:options.catalogRadius};if(options.targetRa)entries.target_ra=options.targetRa;if(options.targetDec)entries.target_dec=options.targetDec;if(options.longitude)entries.observatory_longitude=options.longitude;if(options.latitude)entries.observatory_latitude=options.latitude;if(options.height)entries.observatory_height=options.height;Object.entries(entries).forEach(([key,value])=>body.append(key,String(value)));return (await api.post<FitsPipelineResult>('/fits/pipeline',body,{timeout:180000,onUploadProgress:event=>onProgress(event.total?Math.round(event.loaded/event.total*100):0)})).data}
+export async function pipelineLesson(language:'es'|'en'){return (await api.get<PipelineLesson>('/education/fits-pipeline',{params:{language}})).data}
+export async function professionalFitsDemo(){return (await api.get<FitsPipelineResult>('/fits/demo-professional',{timeout:120000})).data}

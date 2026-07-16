@@ -1,0 +1,1802 @@
+[
+  {
+    "time_days": 0,
+    "relative_flux": 1.00035,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.05,
+    "relative_flux": 1.0013904,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.1,
+    "relative_flux": 0.9993356,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.15,
+    "relative_flux": 1.0011724,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.2,
+    "relative_flux": 0.9999608,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.25,
+    "relative_flux": 0.9994529,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.3,
+    "relative_flux": 1.0009669,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.35,
+    "relative_flux": 0.9985725,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.4,
+    "relative_flux": 1.0000018,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.45,
+    "relative_flux": 1.0005765,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.5,
+    "relative_flux": 0.9929587,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.55,
+    "relative_flux": 0.9783363,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.6,
+    "relative_flux": 0.9763535,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.65,
+    "relative_flux": 0.975868,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.7,
+    "relative_flux": 0.97989,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.75,
+    "relative_flux": 0.9983884,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.8,
+    "relative_flux": 1.0007967,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.85,
+    "relative_flux": 1.0007115,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.9,
+    "relative_flux": 1.000052,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 0.95,
+    "relative_flux": 1.0019511,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1,
+    "relative_flux": 0.9998171,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.05,
+    "relative_flux": 1.0007745,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.1,
+    "relative_flux": 1.0012036,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.15,
+    "relative_flux": 0.9990693,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.2,
+    "relative_flux": 1.0008129,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.25,
+    "relative_flux": 0.999498,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.3,
+    "relative_flux": 0.999854,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.35,
+    "relative_flux": 1.0022056,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.4,
+    "relative_flux": 1.0004536,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.45,
+    "relative_flux": 1.0017003,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.5,
+    "relative_flux": 1.0007306,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.55,
+    "relative_flux": 0.9988066,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.6,
+    "relative_flux": 1.0009026,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.65,
+    "relative_flux": 0.9995583,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.7,
+    "relative_flux": 1.0005752,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.75,
+    "relative_flux": 1.0017644,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.8,
+    "relative_flux": 0.9997169,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.85,
+    "relative_flux": 1.0016713,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.9,
+    "relative_flux": 1.0007981,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 1.95,
+    "relative_flux": 0.9999748,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2,
+    "relative_flux": 1.0014012,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.05,
+    "relative_flux": 0.9988437,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.1,
+    "relative_flux": 1.0000038,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.15,
+    "relative_flux": 1.0008656,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.2,
+    "relative_flux": 0.9999935,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.25,
+    "relative_flux": 1.0025231,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.3,
+    "relative_flux": 1.0006969,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.35,
+    "relative_flux": 0.9999797,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.4,
+    "relative_flux": 1.0007856,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.45,
+    "relative_flux": 0.9986074,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.5,
+    "relative_flux": 1.0007015,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.55,
+    "relative_flux": 1.0006429,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.6,
+    "relative_flux": 0.9996711,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.65,
+    "relative_flux": 1.0017499,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.7,
+    "relative_flux": 0.9999087,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.75,
+    "relative_flux": 1.0007552,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.8,
+    "relative_flux": 1.0013433,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.85,
+    "relative_flux": 0.998878,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.9,
+    "relative_flux": 1.0003736,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 2.95,
+    "relative_flux": 0.9991895,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3,
+    "relative_flux": 0.9993205,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.05,
+    "relative_flux": 1.0018548,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.1,
+    "relative_flux": 1.0001139,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.15,
+    "relative_flux": 1.0011889,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.2,
+    "relative_flux": 1.0005162,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.25,
+    "relative_flux": 0.9915949,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.3,
+    "relative_flux": 0.9765212,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.35,
+    "relative_flux": 0.9751346,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.4,
+    "relative_flux": 0.97569,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.45,
+    "relative_flux": 0.9804299,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.5,
+    "relative_flux": 0.9989935,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.55,
+    "relative_flux": 1.0010465,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.6,
+    "relative_flux": 1.0005302,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.65,
+    "relative_flux": 0.9994226,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.7,
+    "relative_flux": 1.0007828,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.75,
+    "relative_flux": 0.9981409,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.8,
+    "relative_flux": 0.9990359,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.85,
+    "relative_flux": 1.0001567,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.9,
+    "relative_flux": 0.9991551,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 3.95,
+    "relative_flux": 1.001658,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4,
+    "relative_flux": 1.0000588,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.05,
+    "relative_flux": 0.9991957,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.1,
+    "relative_flux": 1.0002703,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.15,
+    "relative_flux": 0.9980493,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.2,
+    "relative_flux": 0.9998101,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.25,
+    "relative_flux": 0.9997895,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.3,
+    "relative_flux": 0.9985448,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.35,
+    "relative_flux": 1.0008112,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.4,
+    "relative_flux": 0.9993204,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.45,
+    "relative_flux": 1.0000797,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.5,
+    "relative_flux": 1.0008724,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.55,
+    "relative_flux": 0.9981854,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.6,
+    "relative_flux": 0.9994922,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.65,
+    "relative_flux": 0.998504,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.7,
+    "relative_flux": 0.9984175,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.75,
+    "relative_flux": 1.0010958,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.8,
+    "relative_flux": 0.9994111,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.85,
+    "relative_flux": 1.0003681,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.9,
+    "relative_flux": 1.0000963,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 4.95,
+    "relative_flux": 0.9980041,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5,
+    "relative_flux": 1.0000717,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.05,
+    "relative_flux": 0.9986929,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.1,
+    "relative_flux": 0.9988119,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.15,
+    "relative_flux": 1.0002706,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.2,
+    "relative_flux": 0.9983728,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.25,
+    "relative_flux": 1.0005333,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.3,
+    "relative_flux": 1.00042,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.35,
+    "relative_flux": 0.9991042,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.4,
+    "relative_flux": 1.0004669,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.45,
+    "relative_flux": 0.9978622,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.5,
+    "relative_flux": 0.9985327,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.55,
+    "relative_flux": 0.9999063,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.6,
+    "relative_flux": 0.9987812,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.65,
+    "relative_flux": 1.0012423,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.7,
+    "relative_flux": 0.9999524,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.75,
+    "relative_flux": 0.9990388,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.8,
+    "relative_flux": 1.0004399,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.85,
+    "relative_flux": 0.9982489,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.9,
+    "relative_flux": 0.9996781,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 5.95,
+    "relative_flux": 0.9997209,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6,
+    "relative_flux": 0.9913923,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.05,
+    "relative_flux": 0.9766955,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.1,
+    "relative_flux": 0.9755856,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.15,
+    "relative_flux": 0.976262,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.2,
+    "relative_flux": 0.9807175,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.25,
+    "relative_flux": 0.9984834,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.3,
+    "relative_flux": 0.9996492,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.35,
+    "relative_flux": 0.9988976,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.4,
+    "relative_flux": 0.9985762,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.45,
+    "relative_flux": 1.0013277,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.5,
+    "relative_flux": 0.9997103,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.55,
+    "relative_flux": 1.0005647,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.6,
+    "relative_flux": 1.000745,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.65,
+    "relative_flux": 0.9986877,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.7,
+    "relative_flux": 1.0007365,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.75,
+    "relative_flux": 0.9993802,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.8,
+    "relative_flux": 0.999058,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.85,
+    "relative_flux": 1.0006404,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.9,
+    "relative_flux": 0.9988597,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 6.95,
+    "relative_flux": 1.0010659,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7,
+    "relative_flux": 1.0013298,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.05,
+    "relative_flux": 0.9998261,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.1,
+    "relative_flux": 1.0012053,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.15,
+    "relative_flux": 0.9987019,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.2,
+    "relative_flux": 0.9991286,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.25,
+    "relative_flux": 1.0006804,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.3,
+    "relative_flux": 0.9993749,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.35,
+    "relative_flux": 1.0017125,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.4,
+    "relative_flux": 1.0007366,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.45,
+    "relative_flux": 0.9997887,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.5,
+    "relative_flux": 1.0014907,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.55,
+    "relative_flux": 0.9993325,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.6,
+    "relative_flux": 1.0003769,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.65,
+    "relative_flux": 1.0004506,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.7,
+    "relative_flux": 0.9987347,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.75,
+    "relative_flux": 1.0012716,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.8,
+    "relative_flux": 1.0004842,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.85,
+    "relative_flux": 1.0010048,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.9,
+    "relative_flux": 1.0022235,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 7.95,
+    "relative_flux": 0.9993404,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8,
+    "relative_flux": 1.0003509,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.05,
+    "relative_flux": 0.9998079,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.1,
+    "relative_flux": 0.9991739,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.15,
+    "relative_flux": 1.0018666,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.2,
+    "relative_flux": 1.000266,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.25,
+    "relative_flux": 1.000968,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.3,
+    "relative_flux": 1.0015739,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.35,
+    "relative_flux": 0.9995466,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.4,
+    "relative_flux": 1.0015047,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.45,
+    "relative_flux": 1.0001437,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.5,
+    "relative_flux": 0.9993442,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.55,
+    "relative_flux": 1.0009806,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.6,
+    "relative_flux": 0.9992688,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.65,
+    "relative_flux": 1.0014023,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.7,
+    "relative_flux": 1.0019636,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.75,
+    "relative_flux": 0.993399,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.8,
+    "relative_flux": 0.9776332,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.85,
+    "relative_flux": 0.9752627,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.9,
+    "relative_flux": 0.9754011,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 8.95,
+    "relative_flux": 0.9804591,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9,
+    "relative_flux": 0.9994719,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.05,
+    "relative_flux": 1.0015884,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.1,
+    "relative_flux": 1.0009033,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.15,
+    "relative_flux": 0.9999105,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.2,
+    "relative_flux": 1.0018619,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.25,
+    "relative_flux": 0.9997316,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.3,
+    "relative_flux": 1.0003503,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.35,
+    "relative_flux": 1.0004342,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.4,
+    "relative_flux": 0.9984661,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.45,
+    "relative_flux": 1.0010026,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.5,
+    "relative_flux": 1.0004732,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.55,
+    "relative_flux": 1.0007724,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.6,
+    "relative_flux": 1.0021524,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.65,
+    "relative_flux": 0.9992534,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.7,
+    "relative_flux": 1.0001183,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.75,
+    "relative_flux": 0.9997786,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.8,
+    "relative_flux": 0.9987908,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.85,
+    "relative_flux": 1.0013318,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.9,
+    "relative_flux": 0.9997346,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 9.95,
+    "relative_flux": 1.0002666,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10,
+    "relative_flux": 1.0012918,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.05,
+    "relative_flux": 0.9993199,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.1,
+    "relative_flux": 1.0011616,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.15,
+    "relative_flux": 0.9998276,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.2,
+    "relative_flux": 0.9985833,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.25,
+    "relative_flux": 1.0002599,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.3,
+    "relative_flux": 0.9986165,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.35,
+    "relative_flux": 1.0006072,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.4,
+    "relative_flux": 1.0014352,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.45,
+    "relative_flux": 0.9995699,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.5,
+    "relative_flux": 1.0009876,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.55,
+    "relative_flux": 0.9988421,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.6,
+    "relative_flux": 0.9987166,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.65,
+    "relative_flux": 1.0003947,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.7,
+    "relative_flux": 0.9985904,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.75,
+    "relative_flux": 1.0004639,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.8,
+    "relative_flux": 1.0001059,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.85,
+    "relative_flux": 0.9991137,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.9,
+    "relative_flux": 1.0013189,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 10.95,
+    "relative_flux": 0.9992825,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11,
+    "relative_flux": 0.9995231,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.05,
+    "relative_flux": 0.99968,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.1,
+    "relative_flux": 0.9975313,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.15,
+    "relative_flux": 1.0000432,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.2,
+    "relative_flux": 0.9997682,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.25,
+    "relative_flux": 0.9998499,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.3,
+    "relative_flux": 1.0014271,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.35,
+    "relative_flux": 0.9986412,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.4,
+    "relative_flux": 0.9994372,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.45,
+    "relative_flux": 0.9993604,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.5,
+    "relative_flux": 0.9911987,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.55,
+    "relative_flux": 0.97643,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.6,
+    "relative_flux": 0.9748915,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.65,
+    "relative_flux": 0.9752937,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.7,
+    "relative_flux": 0.9802002,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.75,
+    "relative_flux": 0.9989261,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.8,
+    "relative_flux": 1.0006836,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.85,
+    "relative_flux": 0.9994722,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.9,
+    "relative_flux": 0.9978849,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 11.95,
+    "relative_flux": 0.9996408,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12,
+    "relative_flux": 0.9981083,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.05,
+    "relative_flux": 0.9999275,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.1,
+    "relative_flux": 1.001027,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.15,
+    "relative_flux": 0.9990889,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.2,
+    "relative_flux": 1.0006218,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.25,
+    "relative_flux": 0.9988189,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.3,
+    "relative_flux": 0.998488,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.35,
+    "relative_flux": 1.0002207,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.4,
+    "relative_flux": 0.9982181,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.45,
+    "relative_flux": 0.9998575,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.5,
+    "relative_flux": 0.9998701,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.55,
+    "relative_flux": 0.9989245,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.6,
+    "relative_flux": 1.0013846,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.65,
+    "relative_flux": 0.9995152,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.7,
+    "relative_flux": 0.9994445,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.75,
+    "relative_flux": 0.9997484,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.8,
+    "relative_flux": 0.9974955,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.85,
+    "relative_flux": 0.999952,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.9,
+    "relative_flux": 0.999913,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 12.95,
+    "relative_flux": 0.9997712,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13,
+    "relative_flux": 1.0015619,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.05,
+    "relative_flux": 0.998993,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.1,
+    "relative_flux": 0.9997704,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.15,
+    "relative_flux": 0.9999881,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.2,
+    "relative_flux": 0.99839,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.25,
+    "relative_flux": 1.0005674,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.3,
+    "relative_flux": 0.9991155,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.35,
+    "relative_flux": 0.9993876,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.4,
+    "relative_flux": 1.0012923,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.45,
+    "relative_flux": 0.99959,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.5,
+    "relative_flux": 1.0012519,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.55,
+    "relative_flux": 1.0002188,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.6,
+    "relative_flux": 0.9983543,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.65,
+    "relative_flux": 1.0001793,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.7,
+    "relative_flux": 0.998744,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.75,
+    "relative_flux": 1.0003086,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.8,
+    "relative_flux": 1.0016226,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.85,
+    "relative_flux": 0.9996356,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.9,
+    "relative_flux": 1.0012877,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 13.95,
+    "relative_flux": 0.9998695,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14,
+    "relative_flux": 0.9993293,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.05,
+    "relative_flux": 1.0010657,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.1,
+    "relative_flux": 0.9988617,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.15,
+    "relative_flux": 1.0002178,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.2,
+    "relative_flux": 1.0005649,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.25,
+    "relative_flux": 0.9927704,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.3,
+    "relative_flux": 0.9782591,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.35,
+    "relative_flux": 0.9765561,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.4,
+    "relative_flux": 0.9761813,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.45,
+    "relative_flux": 0.9800686,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.5,
+    "relative_flux": 0.9982921,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.55,
+    "relative_flux": 1.0005924,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.6,
+    "relative_flux": 1.0006983,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.65,
+    "relative_flux": 1.0002608,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.7,
+    "relative_flux": 1.0022057,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.75,
+    "relative_flux": 0.999877,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.8,
+    "relative_flux": 1.0006087,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.85,
+    "relative_flux": 1.0010807,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.9,
+    "relative_flux": 0.9991603,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 14.95,
+    "relative_flux": 1.0010636,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15,
+    "relative_flux": 0.9996692,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.05,
+    "relative_flux": 0.9997456,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.1,
+    "relative_flux": 1.0019729,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.15,
+    "relative_flux": 1.0003608,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.2,
+    "relative_flux": 1.0018602,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.25,
+    "relative_flux": 1.0010105,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.3,
+    "relative_flux": 0.998892,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.35,
+    "relative_flux": 1.0007283,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.4,
+    "relative_flux": 0.9993299,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.45,
+    "relative_flux": 1.000519,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.5,
+    "relative_flux": 1.0019489,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.55,
+    "relative_flux": 0.9998951,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.6,
+    "relative_flux": 1.0016227,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.65,
+    "relative_flux": 1.0005822,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.7,
+    "relative_flux": 0.9998,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.75,
+    "relative_flux": 1.0014726,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.8,
+    "relative_flux": 0.9990572,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.85,
+    "relative_flux": 1.0000707,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.9,
+    "relative_flux": 1.0006885,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 15.95,
+    "relative_flux": 0.9996946,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16,
+    "relative_flux": 1.0023916,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.05,
+    "relative_flux": 1.000843,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.1,
+    "relative_flux": 1.0001743,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.15,
+    "relative_flux": 1.0007955,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.2,
+    "relative_flux": 0.9983663,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.25,
+    "relative_flux": 1.0004193,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.3,
+    "relative_flux": 1.0005907,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.35,
+    "relative_flux": 0.9998045,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.4,
+    "relative_flux": 1.0018536,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.45,
+    "relative_flux": 0.9997915,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.5,
+    "relative_flux": 1.000461,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.55,
+    "relative_flux": 1.0011661,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.6,
+    "relative_flux": 0.9989372,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.65,
+    "relative_flux": 1.0005375,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.7,
+    "relative_flux": 0.9992114,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.75,
+    "relative_flux": 0.9990607,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.8,
+    "relative_flux": 1.0015305,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.85,
+    "relative_flux": 0.9999881,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.9,
+    "relative_flux": 1.0013036,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 16.95,
+    "relative_flux": 1.0006892,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17,
+    "relative_flux": 0.9915374,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.05,
+    "relative_flux": 0.9762366,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.1,
+    "relative_flux": 0.974872,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.15,
+    "relative_flux": 0.9756327,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.2,
+    "relative_flux": 0.9805697,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.25,
+    "relative_flux": 0.9990597,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.3,
+    "relative_flux": 1.0008673,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.35,
+    "relative_flux": 1.0002439,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.4,
+    "relative_flux": 0.9992529,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.45,
+    "relative_flux": 1.0008711,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.5,
+    "relative_flux": 0.9983186,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.55,
+    "relative_flux": 0.9990102,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.6,
+    "relative_flux": 0.9998968,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.65,
+    "relative_flux": 0.9988427,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.7,
+    "relative_flux": 1.001562,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.75,
+    "relative_flux": 1.0002234,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.8,
+    "relative_flux": 0.9993469,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.85,
+    "relative_flux": 1.0002072,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.9,
+    "relative_flux": 0.9977834,
+    "flux_uncertainty": 0.0013
+  },
+  {
+    "time_days": 17.95,
+    "relative_flux": 0.9995774,
+    "flux_uncertainty": 0.0013
+  }
+]

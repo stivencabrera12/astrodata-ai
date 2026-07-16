@@ -1,0 +1,9 @@
+export interface AnalysisResult {
+  id:string; filename:string; sha256:string; size_bytes:number; kind:string; columns:string[]; x_label:string; y_label:string;
+  x:number[]; y:number[]; stats:{count:number;valid:number;missing:number;mean:number;median:number;std:number;minimum:number;maximum:number};
+  anomalies:{index:number;value:number;score:number;reason:string}[]; quality_score:number; period_candidate:number|null; warnings:string[];
+  diagnostics:{analysis_mode:string;anomaly_method:string;anomaly_threshold:number;signal_to_noise:number;amplitude:number;coefficient_of_variation:number;sampling_cadence:number|null;trend_slope:number;period_power:number|null;false_alarm_probability:number|null;period_reliable:boolean;period_method:string;lomb_scargle_period:number|null;bls_period:number|null;transit_duration:number|null;transit_epoch:number|null;transit_depth:number|null;transit_depth_error:number|null;transit_signal_to_noise:number|null;observed_transits:number;odd_transit_depth:number|null;even_transit_depth:number|null;odd_even_difference_sigma:number|null;secondary_eclipse_depth:number|null;secondary_eclipse_snr:number|null;harmonic_warning:string|null;uncertainty_source:string;baseline_duration:number;transit_duty_cycle:number|null;in_transit_points:number;bls_signal_detection_efficiency:number|null;residual_rms:number|null;candidate_disposition:string;vetting_flags:string[];phase:number[];phase_flux:number[];phase_model:number[];method_notes:string[]};
+}
+export interface Insight {title:string;summary:string;evidence:string[];limitations:string[];recommended_actions:string[];confidence:number;disclaimer:string;source:string}
+export interface AIStatus {configured:boolean;model:string;reasoning_effort:string;key_origin:string;message:string}
+export interface AnalysisOptions {mode:'simple'|'advanced';anomalyMethod:'robust_zscore'|'zscore'|'iqr'|'isolation_forest';threshold:number}

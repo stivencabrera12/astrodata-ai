@@ -1,0 +1,74 @@
+[
+  {
+    "candidate_id": "SYN-000",
+    "ra_deg": 120.0,
+    "dec_deg": -32.0,
+    "flux": 1.000609
+  },
+  {
+    "candidate_id": "SYN-001",
+    "ra_deg": 120.01,
+    "dec_deg": -31.992,
+    "flux": 1.010776
+  },
+  {
+    "candidate_id": "SYN-002",
+    "ra_deg": 120.02,
+    "dec_deg": -31.984,
+    "flux": 1.021197
+  },
+  {
+    "candidate_id": "SYN-003",
+    "ra_deg": 120.03,
+    "dec_deg": -31.976,
+    "flux": 1.019202
+  },
+  {
+    "candidate_id": "SYN-004",
+    "ra_deg": 120.04,
+    "dec_deg": -31.968,
+    "flux": 1.002938
+  },
+  {
+    "candidate_id": "SYN-005",
+    "ra_deg": 120.05,
+    "dec_deg": -31.96,
+    "flux": 0.990555
+  },
+  {
+    "candidate_id": "SYN-006",
+    "ra_deg": 120.06,
+    "dec_deg": -31.952,
+    "flux": 0.982935
+  },
+  {
+    "candidate_id": "SYN-007",
+    "ra_deg": 120.07,
+    "dec_deg": -31.944,
+    "flux": 0.979671
+  },
+  {
+    "candidate_id": "SYN-008",
+    "ra_deg": 120.08,
+    "dec_deg": -31.936,
+    "flux": 0.987111
+  },
+  {
+    "candidate_id": "SYN-009",
+    "ra_deg": 120.09,
+    "dec_deg": -31.928,
+    "flux": 0.998294
+  },
+  {
+    "candidate_id": "SYN-010",
+    "ra_deg": 120.1,
+    "dec_deg": -31.92,
+    "flux": 1.014615
+  },
+  {
+    "candidate_id": "SYN-011",
+    "ra_deg": 120.11,
+    "dec_deg": -31.912,
+    "flux": 1.021252
+  }
+]
